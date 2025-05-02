@@ -41,7 +41,8 @@ namespace ResortApp.Infrastructure.Migrations
 
                     b.Property<string>("Name")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(50)
+                        .HasColumnType("nvarchar(50)");
 
                     b.Property<int>("Occupancy")
                         .HasColumnType("int");
@@ -57,7 +58,7 @@ namespace ResortApp.Infrastructure.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Villas");
+                    b.ToTable("Villas", (string)null);
 
                     b.HasData(
                         new
@@ -90,6 +91,87 @@ namespace ResortApp.Infrastructure.Migrations
                             Price = 400.0,
                             Sqft = 750
                         });
+                });
+
+            modelBuilder.Entity("ResortApp.Domain.Entities.VillaNumber", b =>
+                {
+                    b.Property<int>("VillaNum")
+                        .HasColumnType("int");
+
+                    b.Property<string>("SpecialDetails")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<int>("VillaId")
+                        .HasColumnType("int");
+
+                    b.HasKey("VillaNum");
+
+                    b.HasIndex("VillaId");
+
+                    b.ToTable("VillaNumbers", (string)null);
+
+                    b.HasData(
+                        new
+                        {
+                            VillaNum = 101,
+                            VillaId = 1
+                        },
+                        new
+                        {
+                            VillaNum = 102,
+                            VillaId = 1
+                        },
+                        new
+                        {
+                            VillaNum = 103,
+                            VillaId = 1
+                        },
+                        new
+                        {
+                            VillaNum = 104,
+                            VillaId = 1
+                        },
+                        new
+                        {
+                            VillaNum = 201,
+                            VillaId = 2
+                        },
+                        new
+                        {
+                            VillaNum = 202,
+                            VillaId = 2
+                        },
+                        new
+                        {
+                            VillaNum = 203,
+                            VillaId = 2
+                        },
+                        new
+                        {
+                            VillaNum = 301,
+                            VillaId = 3
+                        },
+                        new
+                        {
+                            VillaNum = 302,
+                            VillaId = 3
+                        },
+                        new
+                        {
+                            VillaNum = 303,
+                            VillaId = 3
+                        });
+                });
+
+            modelBuilder.Entity("ResortApp.Domain.Entities.VillaNumber", b =>
+                {
+                    b.HasOne("ResortApp.Domain.Entities.Villa", "Villa")
+                        .WithMany()
+                        .HasForeignKey("VillaId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Villa");
                 });
 #pragma warning restore 612, 618
         }
