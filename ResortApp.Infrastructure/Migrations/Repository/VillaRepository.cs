@@ -19,8 +19,4 @@ public class VillaRepository : Repository<Villa>, IVillaRepository
         _db.Update(entity);
     }
 
-    public void Save()
-    {
-        _db.SaveChanges();
-    }
 }
