@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <dataSource name="ResortApp@127.0.0.1">
-  <database-model serializer="dbm" dbms="MSSQL" family-id="MSSQL" format-version="4.51">
+  <database-model serializer="dbm" dbms="MSSQL" family-id="MSSQL" format-version="4.55">
     <root id="1">
       <Grants>2|||2|connect|G
 3|||2|connect|G
@@ -17162,24 +17162,24 @@ varchar</ExtendedProperties>
       <LobDataSpaceId>0</LobDataSpaceId>
     </table>
     <column id="5579" parent="5567" name="Id">
-      <DasType>int|0s</DasType>
       <NotNull>1</NotNull>
       <Position>1</Position>
       <SequenceIdentity>1(13)</SequenceIdentity>
+      <StoredType>int|0s</StoredType>
     </column>
     <column id="5580" parent="5567" name="Name">
-      <DasType>nvarchar(max)|0s</DasType>
       <NotNull>1</NotNull>
       <Position>2</Position>
+      <StoredType>nvarchar(max)|0s</StoredType>
     </column>
     <column id="5581" parent="5567" name="Description">
-      <DasType>nvarchar(max)|0s</DasType>
       <Position>3</Position>
+      <StoredType>nvarchar(max)|0s</StoredType>
     </column>
     <column id="5582" parent="5567" name="VillaId">
-      <DasType>int|0s</DasType>
       <NotNull>1</NotNull>
       <Position>4</Position>
+      <StoredType>int|0s</StoredType>
     </column>
     <foreign-key id="5583" parent="5567" name="FK_Amenities_Villas_VillaId">
       <ColNames>VillaId</ColNames>
@@ -17211,23 +17211,23 @@ varchar</ExtendedProperties>
       <UnderlyingIndexName>PK_Amenities</UnderlyingIndexName>
     </key>
     <column id="5587" parent="5568" name="Id">
-      <DasType>int|0s</DasType>
       <NotNull>1</NotNull>
       <Position>1</Position>
       <SequenceIdentity>1</SequenceIdentity>
+      <StoredType>int|0s</StoredType>
     </column>
     <column id="5588" parent="5568" name="RoleId">
-      <DasType>nvarchar(450 char)|0s</DasType>
       <NotNull>1</NotNull>
       <Position>2</Position>
+      <StoredType>nvarchar(450 char)|0s</StoredType>
     </column>
     <column id="5589" parent="5568" name="ClaimType">
-      <DasType>nvarchar(max)|0s</DasType>
       <Position>3</Position>
+      <StoredType>nvarchar(max)|0s</StoredType>
     </column>
     <column id="5590" parent="5568" name="ClaimValue">
-      <DasType>nvarchar(max)|0s</DasType>
       <Position>4</Position>
+      <StoredType>nvarchar(max)|0s</StoredType>
     </column>
     <foreign-key id="5591" parent="5568" name="FK_AspNetRoleClaims_AspNetRoles_RoleId">
       <ColNames>RoleId</ColNames>
@@ -17259,21 +17259,21 @@ varchar</ExtendedProperties>
       <UnderlyingIndexName>PK_AspNetRoleClaims</UnderlyingIndexName>
     </key>
     <column id="5595" parent="5569" name="Id">
-      <DasType>nvarchar(450 char)|0s</DasType>
       <NotNull>1</NotNull>
       <Position>1</Position>
+      <StoredType>nvarchar(450 char)|0s</StoredType>
     </column>
     <column id="5596" parent="5569" name="Name">
-      <DasType>nvarchar(256 char)|0s</DasType>
       <Position>2</Position>
+      <StoredType>nvarchar(256 char)|0s</StoredType>
     </column>
     <column id="5597" parent="5569" name="NormalizedName">
-      <DasType>nvarchar(256 char)|0s</DasType>
       <Position>3</Position>
+      <StoredType>nvarchar(256 char)|0s</StoredType>
     </column>
     <column id="5598" parent="5569" name="ConcurrencyStamp">
-      <DasType>nvarchar(max)|0s</DasType>
       <Position>4</Position>
+      <StoredType>nvarchar(max)|0s</StoredType>
     </column>
     <index id="5599" parent="5569" name="PK_AspNetRoles">
       <Clustering>1</Clustering>
@@ -17297,23 +17297,23 @@ varchar</ExtendedProperties>
       <UnderlyingIndexName>PK_AspNetRoles</UnderlyingIndexName>
     </key>
     <column id="5602" parent="5570" name="Id">
-      <DasType>int|0s</DasType>
       <NotNull>1</NotNull>
       <Position>1</Position>
       <SequenceIdentity>1</SequenceIdentity>
+      <StoredType>int|0s</StoredType>
     </column>
     <column id="5603" parent="5570" name="UserId">
-      <DasType>nvarchar(450 char)|0s</DasType>
       <NotNull>1</NotNull>
       <Position>2</Position>
+      <StoredType>nvarchar(450 char)|0s</StoredType>
     </column>
     <column id="5604" parent="5570" name="ClaimType">
-      <DasType>nvarchar(max)|0s</DasType>
       <Position>3</Position>
+      <StoredType>nvarchar(max)|0s</StoredType>
     </column>
     <column id="5605" parent="5570" name="ClaimValue">
-      <DasType>nvarchar(max)|0s</DasType>
       <Position>4</Position>
+      <StoredType>nvarchar(max)|0s</StoredType>
     </column>
     <foreign-key id="5606" parent="5570" name="FK_AspNetUserClaims_AspNetUsers_UserId">
       <ColNames>UserId</ColNames>
@@ -17345,23 +17345,23 @@ varchar</ExtendedProperties>
       <UnderlyingIndexName>PK_AspNetUserClaims</UnderlyingIndexName>
     </key>
     <column id="5610" parent="5571" name="LoginProvider">
-      <DasType>nvarchar(450 char)|0s</DasType>
       <NotNull>1</NotNull>
       <Position>1</Position>
+      <StoredType>nvarchar(450 char)|0s</StoredType>
     </column>
     <column id="5611" parent="5571" name="ProviderKey">
-      <DasType>nvarchar(450 char)|0s</DasType>
       <NotNull>1</NotNull>
       <Position>2</Position>
+      <StoredType>nvarchar(450 char)|0s</StoredType>
     </column>
     <column id="5612" parent="5571" name="ProviderDisplayName">
-      <DasType>nvarchar(max)|0s</DasType>
       <Position>3</Position>
+      <StoredType>nvarchar(max)|0s</StoredType>
     </column>
     <column id="5613" parent="5571" name="UserId">
-      <DasType>nvarchar(450 char)|0s</DasType>
       <NotNull>1</NotNull>
       <Position>4</Position>
+      <StoredType>nvarchar(450 char)|0s</StoredType>
     </column>
     <foreign-key id="5614" parent="5571" name="FK_AspNetUserLogins_AspNetUsers_UserId">
       <ColNames>UserId</ColNames>
@@ -17394,14 +17394,14 @@ ProviderKey</ColNames>
       <UnderlyingIndexName>PK_AspNetUserLogins</UnderlyingIndexName>
     </key>
     <column id="5618" parent="5572" name="UserId">
-      <DasType>nvarchar(450 char)|0s</DasType>
       <NotNull>1</NotNull>
       <Position>1</Position>
+      <StoredType>nvarchar(450 char)|0s</StoredType>
     </column>
     <column id="5619" parent="5572" name="RoleId">
-      <DasType>nvarchar(450 char)|0s</DasType>
       <NotNull>1</NotNull>
       <Position>2</Position>
+      <StoredType>nvarchar(450 char)|0s</StoredType>
     </column>
     <foreign-key id="5620" parent="5572" name="FK_AspNetUserRoles_AspNetUsers_UserId">
       <ColNames>UserId</ColNames>
@@ -17444,23 +17444,23 @@ RoleId</ColNames>
       <UnderlyingIndexName>PK_AspNetUserRoles</UnderlyingIndexName>
     </key>
     <column id="5625" parent="5573" name="UserId">
-      <DasType>nvarchar(450 char)|0s</DasType>
       <NotNull>1</NotNull>
       <Position>1</Position>
+      <StoredType>nvarchar(450 char)|0s</StoredType>
     </column>
     <column id="5626" parent="5573" name="LoginProvider">
-      <DasType>nvarchar(450 char)|0s</DasType>
       <NotNull>1</NotNull>
       <Position>2</Position>
+      <StoredType>nvarchar(450 char)|0s</StoredType>
     </column>
     <column id="5627" parent="5573" name="Name">
-      <DasType>nvarchar(450 char)|0s</DasType>
       <NotNull>1</NotNull>
       <Position>3</Position>
+      <StoredType>nvarchar(450 char)|0s</StoredType>
     </column>
     <column id="5628" parent="5573" name="Value">
-      <DasType>nvarchar(max)|0s</DasType>
       <Position>4</Position>
+      <StoredType>nvarchar(max)|0s</StoredType>
     </column>
     <foreign-key id="5629" parent="5573" name="FK_AspNetUserTokens_AspNetUsers_UserId">
       <ColNames>UserId</ColNames>
@@ -17489,82 +17489,82 @@ Name</ColNames>
       <UnderlyingIndexName>PK_AspNetUserTokens</UnderlyingIndexName>
     </key>
     <column id="5632" parent="5574" name="Id">
-      <DasType>nvarchar(450 char)|0s</DasType>
       <NotNull>1</NotNull>
       <Position>1</Position>
+      <StoredType>nvarchar(450 char)|0s</StoredType>
     </column>
     <column id="5633" parent="5574" name="UserName">
-      <DasType>nvarchar(256 char)|0s</DasType>
       <Position>2</Position>
+      <StoredType>nvarchar(256 char)|0s</StoredType>
     </column>
     <column id="5634" parent="5574" name="NormalizedUserName">
-      <DasType>nvarchar(256 char)|0s</DasType>
       <Position>3</Position>
+      <StoredType>nvarchar(256 char)|0s</StoredType>
     </column>
     <column id="5635" parent="5574" name="Email">
-      <DasType>nvarchar(256 char)|0s</DasType>
       <Position>4</Position>
+      <StoredType>nvarchar(256 char)|0s</StoredType>
     </column>
     <column id="5636" parent="5574" name="NormalizedEmail">
-      <DasType>nvarchar(256 char)|0s</DasType>
       <Position>5</Position>
+      <StoredType>nvarchar(256 char)|0s</StoredType>
     </column>
     <column id="5637" parent="5574" name="EmailConfirmed">
-      <DasType>bit|0s</DasType>
       <NotNull>1</NotNull>
       <Position>6</Position>
+      <StoredType>bit|0s</StoredType>
     </column>
     <column id="5638" parent="5574" name="PasswordHash">
-      <DasType>nvarchar(max)|0s</DasType>
       <Position>7</Position>
+      <StoredType>nvarchar(max)|0s</StoredType>
     </column>
     <column id="5639" parent="5574" name="SecurityStamp">
-      <DasType>nvarchar(max)|0s</DasType>
       <Position>8</Position>
+      <StoredType>nvarchar(max)|0s</StoredType>
     </column>
     <column id="5640" parent="5574" name="ConcurrencyStamp">
-      <DasType>nvarchar(max)|0s</DasType>
       <Position>9</Position>
+      <StoredType>nvarchar(max)|0s</StoredType>
     </column>
     <column id="5641" parent="5574" name="PhoneNumber">
-      <DasType>nvarchar(max)|0s</DasType>
       <Position>10</Position>
+      <StoredType>nvarchar(max)|0s</StoredType>
     </column>
     <column id="5642" parent="5574" name="PhoneNumberConfirmed">
-      <DasType>bit|0s</DasType>
       <NotNull>1</NotNull>
       <Position>11</Position>
+      <StoredType>bit|0s</StoredType>
     </column>
     <column id="5643" parent="5574" name="TwoFactorEnabled">
-      <DasType>bit|0s</DasType>
       <NotNull>1</NotNull>
       <Position>12</Position>
+      <StoredType>bit|0s</StoredType>
     </column>
     <column id="5644" parent="5574" name="LockoutEnd">
-      <DasType>datetimeoffset|0s</DasType>
       <Position>13</Position>
+      <StoredType>datetimeoffset|0s</StoredType>
     </column>
     <column id="5645" parent="5574" name="LockoutEnabled">
-      <DasType>bit|0s</DasType>
       <NotNull>1</NotNull>
       <Position>14</Position>
+      <StoredType>bit|0s</StoredType>
     </column>
     <column id="5646" parent="5574" name="AccessFailedCount">
-      <DasType>int|0s</DasType>
       <NotNull>1</NotNull>
       <Position>15</Position>
+      <StoredType>int|0s</StoredType>
     </column>
     <column id="5647" parent="5574" name="CreatedAt">
-      <DasType>datetime2|0s</DasType>
       <NotNull>1</NotNull>
       <Position>16</Position>
+      <StoredType>datetime2|0s</StoredType>
       <DefaultConstraintId>1525580473</DefaultConstraintId>
       <DefaultConstraintName>DF__AspNetUse__Creat__5AEE82B9</DefaultConstraintName>
     </column>
     <column id="5648" parent="5574" name="Name">
-      <DasType>nvarchar(max)|0s</DasType>
       <NotNull>1</NotNull>
       <Position>17</Position>
+      <StoredType>nvarchar(max)|0s</StoredType>
       <DefaultConstraintId>1541580530</DefaultConstraintId>
       <DefaultConstraintName>DF__AspNetUser__Name__5BE2A6F2</DefaultConstraintName>
     </column>
@@ -17609,96 +17609,96 @@ Name</ColNames>
       <UnderlyingIndexName>PK_AspNetUsers</UnderlyingIndexName>
     </key>
     <column id="5655" parent="5575" name="Id">
-      <DasType>int|0s</DasType>
       <NotNull>1</NotNull>
       <Position>1</Position>
       <SequenceIdentity>1(1003)</SequenceIdentity>
+      <StoredType>int|0s</StoredType>
     </column>
     <column id="5656" parent="5575" name="UserId">
-      <DasType>nvarchar(450 char)|0s</DasType>
       <NotNull>1</NotNull>
       <Position>2</Position>
+      <StoredType>nvarchar(450 char)|0s</StoredType>
     </column>
     <column id="5657" parent="5575" name="VillaId">
-      <DasType>int|0s</DasType>
       <NotNull>1</NotNull>
       <Position>3</Position>
+      <StoredType>int|0s</StoredType>
     </column>
     <column id="5658" parent="5575" name="Name">
-      <DasType>nvarchar(max)|0s</DasType>
       <NotNull>1</NotNull>
       <Position>4</Position>
+      <StoredType>nvarchar(max)|0s</StoredType>
     </column>
     <column id="5659" parent="5575" name="Email">
-      <DasType>nvarchar(max)|0s</DasType>
       <NotNull>1</NotNull>
       <Position>5</Position>
+      <StoredType>nvarchar(max)|0s</StoredType>
     </column>
     <column id="5660" parent="5575" name="Phone">
-      <DasType>nvarchar(max)|0s</DasType>
       <Position>6</Position>
+      <StoredType>nvarchar(max)|0s</StoredType>
     </column>
     <column id="5661" parent="5575" name="TotalCost">
-      <DasType>float|0s</DasType>
       <NotNull>1</NotNull>
       <Position>7</Position>
+      <StoredType>float|0s</StoredType>
     </column>
     <column id="5662" parent="5575" name="Nights">
-      <DasType>int|0s</DasType>
       <NotNull>1</NotNull>
       <Position>8</Position>
+      <StoredType>int|0s</StoredType>
     </column>
     <column id="5663" parent="5575" name="Status">
-      <DasType>nvarchar(max)|0s</DasType>
       <Position>9</Position>
+      <StoredType>nvarchar(max)|0s</StoredType>
     </column>
     <column id="5664" parent="5575" name="BookingDate">
-      <DasType>datetime2|0s</DasType>
       <NotNull>1</NotNull>
       <Position>10</Position>
+      <StoredType>datetime2|0s</StoredType>
     </column>
     <column id="5665" parent="5575" name="CheckInDate">
-      <DasType>date|0s</DasType>
       <NotNull>1</NotNull>
       <Position>11</Position>
+      <StoredType>date|0s</StoredType>
     </column>
     <column id="5666" parent="5575" name="CheckOutDate">
-      <DasType>date|0s</DasType>
       <NotNull>1</NotNull>
       <Position>12</Position>
+      <StoredType>date|0s</StoredType>
     </column>
     <column id="5667" parent="5575" name="IsPaymentSuccessful">
-      <DasType>bit|0s</DasType>
       <NotNull>1</NotNull>
       <Position>13</Position>
+      <StoredType>bit|0s</StoredType>
     </column>
     <column id="5668" parent="5575" name="PaymentDate">
-      <DasType>datetime2|0s</DasType>
       <NotNull>1</NotNull>
       <Position>14</Position>
+      <StoredType>datetime2|0s</StoredType>
     </column>
     <column id="5669" parent="5575" name="StripeSessionId">
-      <DasType>nvarchar(max)|0s</DasType>
       <Position>15</Position>
+      <StoredType>nvarchar(max)|0s</StoredType>
     </column>
     <column id="5670" parent="5575" name="StripePaymentIntentId">
-      <DasType>nvarchar(max)|0s</DasType>
       <Position>16</Position>
+      <StoredType>nvarchar(max)|0s</StoredType>
     </column>
     <column id="5671" parent="5575" name="ActualCheckInDate">
-      <DasType>datetime2|0s</DasType>
       <NotNull>1</NotNull>
       <Position>17</Position>
+      <StoredType>datetime2|0s</StoredType>
     </column>
     <column id="5672" parent="5575" name="ActualCheckOutDate">
-      <DasType>datetime2|0s</DasType>
       <NotNull>1</NotNull>
       <Position>18</Position>
+      <StoredType>datetime2|0s</StoredType>
     </column>
     <column id="5673" parent="5575" name="VillaNumber">
-      <DasType>int|0s</DasType>
       <NotNull>1</NotNull>
       <Position>19</Position>
+      <StoredType>int|0s</StoredType>
     </column>
     <foreign-key id="5674" parent="5575" name="FK_Bookings_AspNetUsers_UserId">
       <ColNames>UserId</ColNames>
@@ -17745,18 +17745,18 @@ Name</ColNames>
       <UnderlyingIndexName>PK_Bookings</UnderlyingIndexName>
     </key>
     <column id="5680" parent="5576" name="VillaNum">
-      <DasType>int|0s</DasType>
       <NotNull>1</NotNull>
       <Position>1</Position>
+      <StoredType>int|0s</StoredType>
     </column>
     <column id="5681" parent="5576" name="VillaId">
-      <DasType>int|0s</DasType>
       <NotNull>1</NotNull>
       <Position>2</Position>
+      <StoredType>int|0s</StoredType>
     </column>
     <column id="5682" parent="5576" name="SpecialDetails">
-      <DasType>nvarchar(max)|0s</DasType>
       <Position>3</Position>
+      <StoredType>nvarchar(max)|0s</StoredType>
     </column>
     <foreign-key id="5683" parent="5576" name="FK_VillaNumbers_Villas_VillaId">
       <ColNames>VillaId</ColNames>
@@ -17788,46 +17788,46 @@ Name</ColNames>
       <UnderlyingIndexName>PK_VillaNumbers</UnderlyingIndexName>
     </key>
     <column id="5687" parent="5577" name="Id">
-      <DasType>int|0s</DasType>
       <NotNull>1</NotNull>
       <Position>1</Position>
       <SequenceIdentity>1(4)</SequenceIdentity>
+      <StoredType>int|0s</StoredType>
     </column>
     <column id="5688" parent="5577" name="Name">
-      <DasType>nvarchar(50 char)|0s</DasType>
       <NotNull>1</NotNull>
       <Position>2</Position>
+      <StoredType>nvarchar(50 char)|0s</StoredType>
     </column>
     <column id="5689" parent="5577" name="Description">
-      <DasType>nvarchar(max)|0s</DasType>
       <Position>3</Position>
+      <StoredType>nvarchar(max)|0s</StoredType>
     </column>
     <column id="5690" parent="5577" name="Price">
-      <DasType>float|0s</DasType>
       <NotNull>1</NotNull>
       <Position>4</Position>
+      <StoredType>float|0s</StoredType>
     </column>
     <column id="5691" parent="5577" name="Occupancy">
-      <DasType>int|0s</DasType>
       <NotNull>1</NotNull>
       <Position>5</Position>
+      <StoredType>int|0s</StoredType>
     </column>
     <column id="5692" parent="5577" name="Sqft">
-      <DasType>int|0s</DasType>
       <NotNull>1</NotNull>
       <Position>6</Position>
+      <StoredType>int|0s</StoredType>
     </column>
     <column id="5693" parent="5577" name="ImageUrl">
-      <DasType>nvarchar(max)|0s</DasType>
       <Position>7</Position>
+      <StoredType>nvarchar(max)|0s</StoredType>
     </column>
     <column id="5694" parent="5577" name="CreatedDate">
-      <DasType>datetime2|0s</DasType>
       <Position>8</Position>
+      <StoredType>datetime2|0s</StoredType>
     </column>
     <column id="5695" parent="5577" name="UpdatedTime">
-      <DasType>datetime2|0s</DasType>
       <Position>9</Position>
+      <StoredType>datetime2|0s</StoredType>
     </column>
     <index id="5696" parent="5577" name="PK_Villas">
       <Clustering>1</Clustering>
@@ -17844,14 +17844,14 @@ Name</ColNames>
       <UnderlyingIndexName>PK_Villas</UnderlyingIndexName>
     </key>
     <column id="5698" parent="5578" name="MigrationId">
-      <DasType>nvarchar(150 char)|0s</DasType>
       <NotNull>1</NotNull>
       <Position>1</Position>
+      <StoredType>nvarchar(150 char)|0s</StoredType>
     </column>
     <column id="5699" parent="5578" name="ProductVersion">
-      <DasType>nvarchar(32 char)|0s</DasType>
       <NotNull>1</NotNull>
       <Position>2</Position>
+      <StoredType>nvarchar(32 char)|0s</StoredType>
     </column>
     <index id="5700" parent="5578" name="PK___EFMigrationsHistory">
       <Clustering>1</Clustering>

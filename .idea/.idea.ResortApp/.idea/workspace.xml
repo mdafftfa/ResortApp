@@ -9,21 +9,55 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5374bed1-302c-4eea-9550-b97aac22c3e3" name="Changes" comment="Fix Booking Controller">
-      <change afterPath="$PROJECT_DIR$/.idea/.idea.ResortApp/.idea/swagger-settings.xml" afterDir="false" />
+    <list default="true" id="5374bed1-302c-4eea-9550-b97aac22c3e3" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.ResortApp/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.ResortApp/.idea/dataSources.local.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.ResortApp/.idea/dataSources.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.ResortApp/.idea/dataSources.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.ResortApp/.idea/dataSources/b0ed19a9-123e-4bbf-a506-919c284f7a50.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.ResortApp/.idea/dataSources/b0ed19a9-123e-4bbf-a506-919c284f7a50.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.ResortApp/.idea/projectSettingsUpdater.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.ResortApp/.idea/projectSettingsUpdater.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.ResortApp/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.ResortApp/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ResortApp.Application/Services/Implementation/BookingService.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ResortApp.Application/Services/Implementation/BookingService.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ResortApp.Infrastructure/Migrations/Repository/Repository.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ResortApp.Infrastructure/Migrations/Repository/Repository.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ResortApp.Web/Controllers/BookingController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ResortApp.Web/Controllers/BookingController.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ResortApp.Web/appsettings.json" beforeDir="false" afterPath="$PROJECT_DIR$/ResortApp.Web/appsettings.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ResortApp.Infrastructure/Migrations/Repository/AmenityRepository.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ResortApp.Infrastructure/Repository/AmenityRepository.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ResortApp.Infrastructure/Migrations/Repository/ApplicationUserRepository.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ResortApp.Infrastructure/Repository/ApplicationUserRepository.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ResortApp.Infrastructure/Migrations/Repository/BookingRepository.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ResortApp.Infrastructure/Repository/BookingRepository.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ResortApp.Infrastructure/Migrations/Repository/Repository.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ResortApp.Infrastructure/Repository/Repository.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ResortApp.Infrastructure/Migrations/Repository/UnitOfWork.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ResortApp.Infrastructure/Repository/UnitOfWork.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ResortApp.Infrastructure/Migrations/Repository/VillaNumberRepository.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ResortApp.Infrastructure/Repository/VillaNumberRepository.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ResortApp.Infrastructure/Migrations/Repository/VillaRepository.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ResortApp.Infrastructure/Repository/VillaRepository.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Code Snippets/Section 10 - Home Page and Details/1 Home Page UI .txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Code Snippets/Section 10 - Home Page and Details/2 Villa List on Home Page UI.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Code Snippets/Section 10 - Home Page and Details/3 Villa Detail UI.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Code Snippets/Section 11 - Authentication in .NET/1 Login UI.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Code Snippets/Section 11 - Authentication in .NET/2 Register UI.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Code Snippets/Section 12 - Reloading Section of a View/1 Spinner CSS.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Code Snippets/Section 13 - Booking/1 Finalize Booking UI.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Code Snippets/Section 13 - Booking/2 Booking Confirmation UI.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Code Snippets/Section 14 - Manage Booking/1 Booking Detail UI.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Code Snippets/Section 16 - Charts/1 Color for Radial Chart.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Code Snippets/Section 17 - Exports/BookingDetails.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Code Snippets/Section 17 - Exports/ExportVillaDetails.pptx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Code Snippets/Section 2/1 Seed Villa.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Code Snippets/Section 9 - Amenity/1 Seed Amenity.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Images/Room Images/1.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Images/Room Images/2.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Images/Room Images/3.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Images/Room Images/4.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Images/Room Images/5.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Images/Room Images/6.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Images/Room Images/7.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Images/accessDenied.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Images/notfound.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Images/orderConfirmed.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Images/placeholder.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Images/resort.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Images/slide1.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Images/slide2.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/MVC Clean New.pptx" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="4" />
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -75,6 +109,10 @@
   <component name="KubernetesApiProvider">{
   &quot;isMigrated&quot;: true
 }</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="ProblemsViewState">
     <option name="selectedTabId" value="CurrentFile" />
@@ -104,10 +142,17 @@
     &quot;ATTACH_DIALOG_SELECTED_HOST&quot;: &quot;root@sandsmp.ddns.net:22&quot;,
     &quot;HTTP Request.generated-requests | #1.executor&quot;: &quot;Run&quot;,
     &quot;Publish to folder.Publish ResortApp.Web to folder.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
     &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
     &quot;ToolWindowExplorer.ShowToolbar&quot;: &quot;false&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
     &quot;git-widget-placeholder&quot;: &quot;master&quot;,
     &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
     &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
@@ -116,40 +161,40 @@
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
     &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;project.propVCSSupport.Confirmation&quot;,
     &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   },
   &quot;keyToStringList&quot;: {
     &quot;DatabaseDriversLRU&quot;: [
       &quot;sqlserver.localdb&quot;,
       &quot;sqlserver&quot;
-    ],
-    &quot;rider.external.source.directories&quot;: [
-      &quot;C:\\Users\\ASUS\\AppData\\Roaming\\JetBrains\\Rider2023.3\\resharper-host\\DecompilerCache&quot;,
-      &quot;C:\\Users\\ASUS\\AppData\\Roaming\\JetBrains\\Rider2023.3\\resharper-host\\SourcesCache&quot;,
-      &quot;C:\\Users\\ASUS\\AppData\\Local\\Symbols\\src&quot;
     ]
   }
 }</component>
   <component name="RunManager" selected="Publish to folder.Publish ResortApp.Web to folder">
     <configuration name="Publish ResortApp.Web to folder" type="DotNetFolderPublish" factoryName="Publish to folder">
-      <riderPublish configuration="Release" delete_existing_files="true" platform="Any CPU" runtime="win-x86" self_contained="true" target_folder="$PROJECT_DIR$/ResortApp.Web/bin/Release/net8.0/win-x86/publish" target_framework="net8.0" uuid_high="4993719943908904761" uuid_low="-8185179828770961212" />
+      <riderPublish configuration="Release" delete_existing_files="true" platform="Any CPU" self_contained="true" target_folder="$PROJECT_DIR$/ResortApp.Web/bin/Release/net8.0/win-x86/publish" target_framework="net8.0" uuid_high="4993719943908904761" uuid_low="-8185179828770961212">
+        <runtimes>
+          <item value="win-x86" />
+        </runtimes>
+      </riderPublish>
       <method v="2" />
     </configuration>
-    <configuration name="generated-requests | #1" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$APPLICATION_CONFIG_DIR$/scratches/generated-requests.http" requestIdentifier="#1" runType="Run single request">
+    <configuration name="generated-requests | #1" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$APPLICATION_CONFIG_DIR$/scratches/generated-requests.http" runType="Run single request">
       <method v="2" />
     </configuration>
     <configuration name="ResortApp.Web: IIS Express" type="LaunchSettings" factoryName=".NET Launch Settings Profile">
       <option name="LAUNCH_PROFILE_PROJECT_FILE_PATH" value="$PROJECT_DIR$/ResortApp.Web/ResortApp.Web.csproj" />
       <option name="LAUNCH_PROFILE_TFM" value="net8.0" />
       <option name="LAUNCH_PROFILE_NAME" value="IIS Express" />
-      <option name="USE_EXTERNAL_CONSOLE" value="0" />
       <option name="USE_MONO" value="0" />
       <option name="RUNTIME_ARGUMENTS" value="" />
       <option name="GENERATE_APPLICATIONHOST_CONFIG" value="1" />
       <option name="SHOW_IIS_EXPRESS_OUTPUT" value="0" />
       <option name="SEND_DEBUG_REQUEST" value="1" />
       <option name="ADDITIONAL_IIS_EXPRESS_ARGUMENTS" value="" />
+      <option name="AUTO_ATTACH_CHILDREN" value="0" />
+      <option name="MIXED_MODE_DEBUG" value="0" />
       <method v="2">
         <option name="Build" />
       </method>
@@ -158,13 +203,14 @@
       <option name="LAUNCH_PROFILE_PROJECT_FILE_PATH" value="$PROJECT_DIR$/ResortApp.Web/ResortApp.Web.csproj" />
       <option name="LAUNCH_PROFILE_TFM" value="net8.0" />
       <option name="LAUNCH_PROFILE_NAME" value="http" />
-      <option name="USE_EXTERNAL_CONSOLE" value="0" />
       <option name="USE_MONO" value="0" />
       <option name="RUNTIME_ARGUMENTS" value="" />
       <option name="GENERATE_APPLICATIONHOST_CONFIG" value="1" />
       <option name="SHOW_IIS_EXPRESS_OUTPUT" value="0" />
       <option name="SEND_DEBUG_REQUEST" value="1" />
       <option name="ADDITIONAL_IIS_EXPRESS_ARGUMENTS" value="" />
+      <option name="AUTO_ATTACH_CHILDREN" value="0" />
+      <option name="MIXED_MODE_DEBUG" value="0" />
       <method v="2">
         <option name="Build" />
       </method>
@@ -173,13 +219,14 @@
       <option name="LAUNCH_PROFILE_PROJECT_FILE_PATH" value="$PROJECT_DIR$/ResortApp.Web/ResortApp.Web.csproj" />
       <option name="LAUNCH_PROFILE_TFM" value="net8.0" />
       <option name="LAUNCH_PROFILE_NAME" value="https" />
-      <option name="USE_EXTERNAL_CONSOLE" value="0" />
       <option name="USE_MONO" value="0" />
       <option name="RUNTIME_ARGUMENTS" value="" />
       <option name="GENERATE_APPLICATIONHOST_CONFIG" value="1" />
       <option name="SHOW_IIS_EXPRESS_OUTPUT" value="0" />
       <option name="SEND_DEBUG_REQUEST" value="1" />
       <option name="ADDITIONAL_IIS_EXPRESS_ARGUMENTS" value="" />
+      <option name="AUTO_ATTACH_CHILDREN" value="0" />
+      <option name="MIXED_MODE_DEBUG" value="0" />
       <method v="2">
         <option name="Build" />
       </method>
@@ -319,6 +366,8 @@
       <workItem from="1754206636165" duration="1569000" />
       <workItem from="1754211519967" duration="29672000" />
       <workItem from="1754286890873" duration="13889000" />
+      <workItem from="1796616566697" duration="214000" />
+      <workItem from="1796616794920" duration="141000" />
     </task>
     <task id="LOCAL-00078" summary="Load Dashboard Total Bookings Data">
       <option name="closed" value="true" />
@@ -719,6 +768,7 @@
     <option name="version" value="3" />
   </component>
   <component name="UnityCheckinConfiguration" checkUnsavedScenes="true" />
+  <component name="UnityProjectConfiguration" hasMinimizedUI="false" />
   <component name="Vcs.Log.Tabs.Properties">
     <option name="TAB_STATES">
       <map>
@@ -762,8 +812,21 @@
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
+      <breakpoints>
+        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
+          <properties exception="System.OperationCanceledException" breakIfHandledByOtherCode="false" displayValue="System.OperationCanceledException" />
+          <option name="timeStamp" value="1" />
+        </breakpoint>
+        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
+          <properties exception="System.Threading.Tasks.TaskCanceledException" breakIfHandledByOtherCode="false" displayValue="System.Threading.Tasks.TaskCanceledException" />
+          <option name="timeStamp" value="2" />
+        </breakpoint>
+        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
+          <properties exception="System.Threading.ThreadAbortException" breakIfHandledByOtherCode="false" displayValue="System.Threading.ThreadAbortException" />
+          <option name="timeStamp" value="3" />
+        </breakpoint>
+      </breakpoints>
       <default-breakpoints>
-        <breakpoint enabled="true" type="DotNet Exception Breakpoints" />
         <breakpoint enabled="true" type="CidrExceptionBreakpoint" />
         <breakpoint enabled="true" type="javascript-exception" />
       </default-breakpoints>
