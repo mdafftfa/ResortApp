@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ResortApp.Application/ResortApp.Application.csproj" />
+  <Project Path="ResortApp.Domain/ResortApp.Domain.csproj" />
+  <Project Path="ResortApp.Infrastructure/ResortApp.Infrastructure.csproj" />
+  <Project Path="ResortApp.Web/ResortApp.Web.csproj" />
+</Solution>
