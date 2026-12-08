@@ -1,6 +1,7 @@
 <Solution>
-  <Project Path="ResortApp.Application/ResortApp.Application.csproj" />
-  <Project Path="ResortApp.Domain/ResortApp.Domain.csproj" />
-  <Project Path="ResortApp.Infrastructure/ResortApp.Infrastructure.csproj" />
-  <Project Path="ResortApp.Web/ResortApp.Web.csproj" />
+  <Project Path="src/ResortApp.Web/ResortApp.Web.csproj" />
+  <Project Path="src/ResortApp.Domain/ResortApp.Domain.csproj" />
+  <Project Path="src/ResortApp.Application/ResortApp.Application.csproj" />
+  <Project Path="src/ResortApp.Infrastructure/ResortApp.Infrastructure.csproj" />
+  <Project Path="tests/ResortApp.Test/ResortApp.Test.csproj" />
 </Solution>

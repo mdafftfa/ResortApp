@@ -12,6 +12,11 @@
 .gitignore
 assets
 
+# ASP.NET Core local and secret configuration
+appsettings.json
+appsettings.*.json
+!appsettings.Example.json
+
 # User-specific files (MonoDevelop/Xamarin Studio)
 *.userprefs
 
